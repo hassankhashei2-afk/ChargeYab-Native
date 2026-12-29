@@ -170,7 +170,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(rootLayout)
 
         webView.clearCache(true)
-        webView.loadUrl("https://lovable.app")
+        webView.loadUrl("https://charge-match-compass.lovable.app")
     }
 
     private fun createMetricView(initialText: String): TextView {
