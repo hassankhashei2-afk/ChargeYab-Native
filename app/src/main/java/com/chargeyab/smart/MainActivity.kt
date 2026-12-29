@@ -1,7 +1,6 @@
 package com.chargeyab.smart
 
 import android.Manifest
-import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
@@ -160,7 +159,7 @@ class MainActivity : AppCompatActivity() {
         rootLayout.addView(webView)
         setContentView(rootLayout)
 
-        webView.loadUrl("https://lovable.app")
+        webView.loadUrl("https://charge-match-compass.lovable.app")
     }
 
     private fun createMetricView(initialText: String): TextView {
